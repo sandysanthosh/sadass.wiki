@@ -1,0 +1,1 @@
+http://api.prototypejs.org/language/Date/prototype/toISOString/
